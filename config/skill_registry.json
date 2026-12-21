@@ -49,5 +49,8 @@
   "video-fix-compositing": ".agents/skills/video-fix-compositing/SKILL.md",
   "grill-me": ".agents/skills/grill-me/SKILL.md",
   "grill-me-matt": ".agents/skills/grill-me-matt/SKILL.md",
-  "grilling": ".agents/skills/grilling/SKILL.md"
+  "grilling": ".agents/skills/grilling/SKILL.md",
+  "agente-critico": ".agents/skills/agente-critico/SKILL.md",
+  "agente-continuidade": ".agents/skills/agente-continuidade/SKILL.md",
+  "agente-direitos": ".agents/skills/agente-direitos/SKILL.md"
 }

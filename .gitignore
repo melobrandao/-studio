@@ -7,6 +7,9 @@
 !/studio.py
 !/AGENTS.md
 !/CLAUDE.md
+!/.claude/
+/.claude/*
+!/.claude/agents/
 !/.agents/
 !/config/
 /config/*

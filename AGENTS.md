@@ -34,6 +34,18 @@ Fluxo: **briefing → crítica → bíblia visual → personagens e mundo → sh
 - Imagens locais: `scripts/comfy_iniciar.ps1` abre o ComfyUI; `python scripts/comfy_ficha.py <ficha.json> --modo retrato|giro|expressoes` gera, salvando versão, semente e prompt. Nunca sobrescrever uma versão.
 - **Original sempre:** referências servem só para clima e arquétipo. Sem marcas, logos, músicas ou designs de terceiros. Paródias evocam sem copiar nome, logo, fonte ou desenho.
 
+## Agentes revisores
+
+Três revisores independentes, com instruções em `.agents/skills/agente-*` (fonte única):
+
+| Agente | Quando usar |
+|---|---|
+| `agente-critico` | Antes de aprovar briefing, roteiro, storyboard ou animatic, e antes de gastar crédito. |
+| `agente-continuidade` | Depois de gerar imagens e antes de aprovar uma folha ou mandar um plano ao gerador pago. |
+| `agente-direitos` | Antes de qualquer publicação, push ou envio externo. |
+
+No Claude Code eles rodam como subagentes com contexto próprio (`.claude/agents/`): crítico e continuidade só leem arquivos; direitos também roda comandos de consulta, como `git ls-files`. No Codex, use a skill de mesmo nome. Revisores só apontam: não editam, não geram e não gastam.
+
 ## Lutas
 
 Para criar ou revisar uma luta, seguir as skills `genres-action-combat` e `combat-biomechanics`. Registrar beats, continuidade e som na direção da obra antes de adaptar para qualquer gerador.
