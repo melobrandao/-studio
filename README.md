@@ -8,6 +8,8 @@ As obras em produção ficam privadas até a estreia.
 
 ## Como trabalhamos
 
+👉 **[Arquitetura e fluxo do estúdio](ARQUITETURA.md)**: quem faz o quê, onde cada coisa fica e o caminho da ideia ao vídeo, com diagramas.
+
 1. **Direção antes da geração.** Briefing → personagens e cenários → storyboard → animatic com som → só então animação.
 2. **Personagem pela ação.** A personalidade aparece no jeito de agir no mundo, não em explicação.
 3. **Ficha como fonte única.** Cada personagem tem um `ficha.json`. O texto legível e o prompt são gerados a partir dele, para o personagem não mudar entre imagens.
