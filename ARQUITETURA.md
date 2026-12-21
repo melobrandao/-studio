@@ -43,8 +43,8 @@ flowchart TD
 ### Cada etapa explicada
 
 1. **Entrevista.** A IA faz uma pergunta por vez, sempre com uma sugestão ("Sugiro X, porque Y. Pode ser?"). O diretor responde "ok" ou ajusta. Assim só o que o diretor sabe vem dele, e o resto é proposto.
-2. **Briefing** (`<obra>/direcao/briefing.md`). Reúne tudo o que foi decidido: logline, mundo, personagens, estrutura segundo a segundo, estilo, som, final, regras de direitos e riscos. É a fonte da história.
-3. **Fichas** (`<obra>/personagens/<id>/ficha.json`). Cada personagem tem uma ficha com aparência, cores exatas (código hex), objetos que nunca mudam, manias, detalhe íntimo, voz, relações e o texto-base do prompt. **A ficha é a fonte única**: se o personagem muda, muda aqui.
+2. **Briefing** (`projects/<obra>/direcao/briefing.md`). Reúne tudo o que foi decidido: logline, mundo, personagens, estrutura segundo a segundo, estilo, som, final, regras de direitos e riscos. É a fonte da história.
+3. **Fichas** (`projects/<obra>/personagens/<id>/ficha.json`). Cada personagem tem uma ficha com aparência, cores exatas (código hex), objetos que nunca mudam, manias, detalhe íntimo, voz, relações e o texto-base do prompt. **A ficha é a fonte única**: se o personagem muda, muda aqui.
 4. **Prompt montado por script.** Um script lê a ficha e escreve o prompt. Como as palavras são sempre as mesmas, o personagem não "deriva" de uma imagem para outra. A mesma ficha também gera a `ficha.md`, a versão legível para pessoas.
 5. **Geração local.** O prompt vai para o ComfyUI, um programa aberto que roda no computador do estúdio, com o modelo de anime Animagine XL 4.0 (aberto, com uso comercial das imagens permitido). Cada imagem é salva com um `.json` ao lado com a **semente** e o prompt, para poder ser refeita idêntica.
 6. **Revisão.** A IA compara a imagem com a ficha (cores, objetos, idade, proporções) e aponta o que errou. O diretor decide.
@@ -60,32 +60,45 @@ flowchart TD
 ```mermaid
 flowchart LR
     subgraph GH["🌐 GitHub (este repositório, público)"]
-        R1["README do estúdio"]
-        R2["Obras originais liberadas<br/>briefing, fichas, imagens aprovadas"]
+        R1["README e arquitetura"]
+        R2["Obras originais liberadas<br/>briefing, fichas, imagens"]
+        R3["Skills e scripts de personagem<br/>instruções e automações da IA"]
     end
     subgraph PC["🖥️ Computador do estúdio (privado)"]
         P1["Ferramentas<br/>ComfyUI, modelo, FFmpeg, Krita"]
-        P2["Skills e scripts<br/>instruções e automações da IA"]
+        P2["Ferramentas de produção<br/>e configurações locais"]
         P3["Outros projetos e testes"]
         P4["Orçamento e registros"]
     end
     subgraph EXT["☁️ Serviço pago (só com autorização)"]
         X1["Kling via Higgsfield"]
     end
-    P2 -- "gera e organiza" --> R2
+    R3 -- "guia a IA" --> R2
     P1 -- "imagens grátis" --> R2
     R2 -- "referência aprovada" --> X1
     X1 -- "vídeo" --> P3
 ```
 
-- **No GitHub** entra só o que é da obra original e pode ser visto: briefing, fichas e imagens. Um filtro (`.gitignore`) bloqueia todo o resto. Para liberar uma obra nova, adiciona-se uma linha com o nome da pasta dela.
-- **No computador do estúdio** ficam as ferramentas, as instruções da IA, os testes e os outros projetos.
+- **No GitHub** entra só o que foi liberado: as obras originais (briefing, fichas, imagens), as **skills** (`.agents/skills/`, as instruções que o Claude e o Codex seguem, listadas em `config/skill_registry.json`) e os scripts de personagem (`studio.py`, `scripts/comfy_ficha.py`, `config/comfyui.json`). Um filtro (`.gitignore`) bloqueia todo o resto. Para liberar uma obra nova, adiciona-se uma linha com o nome da pasta dela em `projects/.gitignore`.
+- **No computador do estúdio** ficam as ferramentas instaladas (ComfyUI, modelo, FFmpeg, Krita), o orçamento, os registros, os testes e os outros projetos.
 - **O serviço pago** recebe só a referência aprovada e o prompt do plano, nada mais.
+
+## Estrutura do repositório
+
+```
+.agents/skills/                   instruções da IA, uma pasta por especialidade
+config/skill_registry.json        índice das skills (Claude e Codex usam o mesmo)
+config/comfyui.json               modelo e parâmetros da geração local
+studio.py                         valida fichas e monta prompts (python studio.py ficha <ficha.json> --md)
+scripts/comfy_ficha.py            gera imagens no ComfyUI a partir da ficha
+scripts/comfy_iniciar.ps1         abre o ComfyUI local
+projects/<obra>/                  cada obra original
+```
 
 ## Estrutura de uma obra
 
 ```
-<obra>/
+projects/<obra>/
 ├── README.md                     visão geral da obra
 ├── direcao/
 │   └── briefing.md               decisões de direção (a história)

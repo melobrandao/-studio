@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Me · Matt Pocock"
+  short_description: "Revisar uma ideia por rodadas com recomendações"
+policy:
+  allow_implicit_invocation: false

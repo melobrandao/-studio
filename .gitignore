@@ -1,6 +1,19 @@
-# Repositório do estúdio: só entram obras originais liberadas aqui.
-# Todo o resto em projects/ fica só na máquina local.
+# Repositório público do estúdio: só entra o que está liberado abaixo.
+# Todo o resto do estúdio fica só na máquina local.
 /*
 !/.gitignore
-!/README.md
+!/.github/
 !/ARQUITETURA.md
+!/studio.py
+!/.agents/
+!/config/
+/config/*
+!/config/skill_registry.json
+!/config/comfyui.json
+!/scripts/
+/scripts/*
+!/scripts/comfy_ficha.py
+!/scripts/comfy_iniciar.ps1
+!/projects/
+__pycache__/
+*.pyc
