@@ -41,7 +41,7 @@ def ficha_prompt(d):
             x=x.strip().rstrip('.')
             if x and x not in itens: itens.append(x)
     return {'id':d['id'],'status':d['status'],'positivo':', '.join(itens),
-            'negativo':', '.join(d['prompt'].get('negativo_en',[])),'aviso':None if d['status']=='aprovada' else 'ficha ainda não aprovada por Carlos'}
+            'negativo':', '.join(d['prompt'].get('negativo_en',[])),'aviso':None if d['status']=='aprovada' else 'ficha ainda não aprovada pelo diretor'}
 def ficha_md(d):
     L=[f"# {d['nome']} | ficha v{d['versao']} ({d['status']})",'',f"Gerada de ficha.json por `studio.py ficha --md`. Edite o JSON, não este arquivo.",'',f"**Papel:** {d['papel']}",'','## Identidade','']
     L+= [f"- **{k}:** {v}" for k,v in d['identidade'].items()]

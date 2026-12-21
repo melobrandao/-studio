@@ -11,7 +11,7 @@ Objetivo: o personagem ser o mesmo em todo plano, em qualquer gerador, operado p
 - `projects/<obra>/personagens/<id>/ficha.json`: dados que a máquina lê. Campos obrigatórios: id, nome, obra, versao, status (proposta|aprovada), papel, identidade, paleta (hex), sombra_tons, silhueta, assinaturas (pt + en + sempre_visivel), figurino (pt + en), prompt (base_en + negativo_en). Recomendados: expressoes, manias, intimo, voz, relacoes, referencias.
 - `ficha.md` é gerada: `python studio.py ficha <ficha.json> --md`. Nunca editar o md à mão.
 - O trecho de prompt sai do mesmo comando (sem `--md`). Copiar o trecho como veio; não reescrever com sinônimos.
-- Mudou o design? Subir `versao`, voltar `status` para proposta e registrar no diário. Uma ficha aprovada só muda com autorização de Carlos.
+- Mudou o design? Subir `versao`, voltar `status` para proposta e registrar no diário. Uma ficha aprovada só muda com autorização do diretor.
 
 ## Método (nesta ordem)
 
@@ -23,7 +23,7 @@ Objetivo: o personagem ser o mesmo em todo plano, em qualquer gerador, operado p
 6. **Expressões.** 6 por protagonista, tiradas das cenas reais do roteiro, não genéricas.
 7. **Escala.** Altura relativa a outro personagem da obra (há povos de tamanhos diferentes).
 8. **Checklist anti-cópia** (abaixo). Registrar em `referencias` o que foi tomado de cada referência e o que foi afastado.
-9. **Aprovação.** Mostrar a Carlos a ficha.md e as imagens; só então `status: aprovada`. Folhas aprovadas vão para a biblioteca (skill asset-library) e viram referência de personagem no gerador (ex.: Element Reference do Kling).
+9. **Aprovação.** Mostrar ao diretor a ficha.md e as imagens; só então `status: aprovada`. Folhas aprovadas vão para a biblioteca (skill asset-library) e viram referência de personagem no gerador (ex.: Element Reference do Kling).
 
 ## Checklist anti-cópia
 
@@ -46,4 +46,4 @@ Objetivo: o personagem ser o mesmo em todo plano, em qualquer gerador, operado p
 - Objeto de cena sumindo ou mudando de mão: registrar lado (esquerdo/direito) na assinatura.
 - Proporções exageradas ou fanservice vindos da referência: listar no `negativo_en`.
 
-Não gerar, enviar nem gastar crédito sem autorização específica de Carlos.
+Não gerar, enviar nem gastar crédito sem autorização específica do diretor.
