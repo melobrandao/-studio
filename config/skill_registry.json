@@ -26,6 +26,7 @@
   "core-model-selection": ".agents/skills/core-model-selection/SKILL.md",
   "core-cinematography": ".agents/skills/core-cinematography/SKILL.md",
   "core-character-design": ".agents/skills/core-character-design/SKILL.md",
+  "character-design-review": ".agents/skills/character-design-review/SKILL.md",
   "core-sound-design": ".agents/skills/core-sound-design/SKILL.md",
   "core-storyboard": ".agents/skills/core-storyboard/SKILL.md",
   "core-post-production": ".agents/skills/core-post-production/SKILL.md",
@@ -52,5 +53,19 @@
   "grilling": ".agents/skills/grilling/SKILL.md",
   "agente-critico": ".agents/skills/agente-critico/SKILL.md",
   "agente-continuidade": ".agents/skills/agente-continuidade/SKILL.md",
-  "agente-direitos": ".agents/skills/agente-direitos/SKILL.md"
+  "agente-direitos": ".agents/skills/agente-direitos/SKILL.md",
+  "fight-scene-director": ".agents/skills/fight-scene-director/SKILL.md",
+  "fight-prompt-craft": ".agents/skills/fight-prompt-craft/SKILL.md",
+  "acting-for-animation": ".agents/skills/acting-for-animation/SKILL.md",
+  "mystery-drama-structure": ".agents/skills/mystery-drama-structure/SKILL.md",
+  "anime-preproduction-pipeline": ".agents/skills/anime-preproduction-pipeline/SKILL.md",
+  "ai-animation-failure-fixes": ".agents/skills/ai-animation-failure-fixes/SKILL.md",
+  "video-prompt-audit": ".agents/skills/video-prompt-audit/SKILL.md",
+  "export-profiles": ".agents/skills/export-profiles/SKILL.md",
+  "narration-shotlist": ".agents/skills/narration-shotlist/SKILL.md",
+  "animation-styles-library": ".agents/skills/animation-styles-library/SKILL.md",
+  "fight-choreography-reactive": ".agents/skills/fight-choreography-reactive/SKILL.md",
+  "self-contained-shots": ".agents/skills/self-contained-shots/SKILL.md",
+  "cena-anime": ".agents/skills/cena-anime/SKILL.md",
+  "style-repertoire": ".agents/skills/style-repertoire/SKILL.md"
 }

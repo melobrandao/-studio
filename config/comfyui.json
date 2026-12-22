@@ -6,8 +6,11 @@
   "qualidade_pos": "masterpiece, high score, great score, absurdres",
   "qualidade_neg": "lowres, bad anatomy, bad hands, extra digits, missing fingers, text, watermark, signature, logo, blurry, jpeg artifacts, nsfw",
   "modos": {
+    "busto": {"largura": 896, "altura": 1152, "prefixo": "solo, upper body, portrait, face focus, looking at viewer, simple grey background, character design"},
     "retrato": {"largura": 832, "altura": 1216, "prefixo": "solo, full body, standing, simple white background, character design"},
+    "angulo": {"largura": 832, "altura": 1216, "prefixo": "solo, full body, standing straight, arms at sides, simple white background, character design"},
     "giro": {"largura": 1536, "altura": 640, "prefixo": "character turnaround sheet, multiple views of the same character, front view, three-quarter view, side view, back view, full body, standing, simple white background, reference sheet"},
+    "pose": {"largura": 1344, "altura": 768, "prefixo": "solo, cinematic wide shot"},
     "expressoes": {"largura": 1216, "altura": 832, "prefixo": "expression sheet, multiple views of the same character's face, portrait, simple white background"}
   },
   "amostrador": {"passos": 28, "cfg": 5.0, "sampler": "euler_ancestral", "scheduler": "normal"}

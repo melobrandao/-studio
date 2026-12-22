@@ -32,6 +32,8 @@ Objetivo: o personagem ser o mesmo em todo plano, em qualquer gerador, operado p
 - Paródias evocam sem copiar: nome, logo, fonte e desenho próprios.
 - Sem marcas visíveis em objetos (relógio, fone, console, placas).
 
+Para a revisão técnica de um design antes de recomendar uma versão, aplique [character-design-review](../character-design-review/SKILL.md).
+
 ## Critérios de aceite
 
 - `studio.py ficha` retorna `valida: true`.

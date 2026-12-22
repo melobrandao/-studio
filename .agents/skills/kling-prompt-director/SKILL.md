@@ -104,3 +104,6 @@ Descrever **traços**, não nomes de artistas vivos. Os nomes ficam em `estilos.
 
 ## Quando usar `grill-me`
 Se o projeto for novo ou a ideia estiver vaga e cara de refazer, ou se o diretor pedir ("me interroga"), rodar a skill `grill-me` antes de escrever o prompt.
+
+## Repertório de referências
+Antes de escolher o estilo ou refinar o prompt, consultar `style-repertoire`. O estilo travado da obra prevalece.

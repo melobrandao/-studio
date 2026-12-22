@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cena de anime"
+  short_description: "Dirige cenas de anime com personagem e cenário travados"
+  default_prompt: "Crie uma cena de anime de 30 segundos com personagens e cenário iguais em todos os planos."
+policy:
+  allow_implicit_invocation: true

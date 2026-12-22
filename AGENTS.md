@@ -53,6 +53,8 @@ Para criar ou revisar uma luta, seguir as skills `genres-action-combat` e `comba
 ## Qualidade e registro
 
 - Não declarar pronto sem evidência (arquivo gerado, teste rodado, imagem conferida).
+- Em comparações de pós-produção, usar o mesmo trecho, tamanho e cadência. Indicar o tempo ou quadro do ganho e de qualquer defeito, inclusive em movimento. Distinguir áudio conferido de faixa apenas detectada.
+- Para retomar uma tarefa longa, registrar o objetivo, a última versão verificada, a evidência e o próximo passo. Se uma etapa travar, concluir o que for independente e apontar o bloqueio na entrega.
 - Não sobrescrever arquivos de outra pessoa ou conflitantes.
 - Registrar decisões novas no briefing da obra.
 
