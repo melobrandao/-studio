@@ -4,7 +4,7 @@ Estúdio independente de anime original. Cada obra vive na sua própria pasta, c
 
 ## Obras
 
-As obras em produção ficam privadas até a estreia.
+As obras em produção ficam privadas até a estreia. Este repositório mostra o processo, as skills e as ferramentas.
 
 ## Como trabalhamos
 

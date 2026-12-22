@@ -1,0 +1,35 @@
+{
+  "id": "lia-exemplo",
+  "nome": "Lia",
+  "obra": "exemplo",
+  "versao": 1,
+  "status": "proposta",
+  "papel": "Personagem de exemplo, criada só para testar a instalação. Não pertence a nenhuma obra.",
+  "identidade": {
+    "idade": "32 anos",
+    "corpo": "estatura média, postura ereta",
+    "rosto": "rosto oval, sobrancelhas retas",
+    "cabelo": "castanho, curto, na altura do queixo",
+    "olhos": "verdes"
+  },
+  "silhueta": "Casaco reto até o joelho e bolsa de carteiro atravessada no corpo.",
+  "figurino": {
+    "pt": "Casaco azul-marinho, suéter creme, calça cinza e botas marrons.",
+    "en": "navy blue knee-length coat, cream sweater, grey trousers, brown boots"
+  },
+  "assinaturas": [
+    {"pt": "Bolsa de carteiro de lona atravessada no corpo", "en": "canvas messenger bag worn across her body", "sempre_visivel": true},
+    {"pt": "Cachecol amarelo", "en": "mustard yellow scarf", "sempre_visivel": true}
+  ],
+  "paleta": [
+    {"parte": "cabelo", "hex": "#5A3B28"},
+    {"parte": "casaco", "hex": "#22304F"},
+    {"parte": "cachecol", "hex": "#D9A42B"}
+  ],
+  "sombra_tons": 2,
+  "expressoes": ["neutra atenta (padrão)", "sorriso discreto"],
+  "prompt": {
+    "base_en": "1girl, mature female, adult, 32 years old, oval face, straight eyebrows, green eyes, short brown hair, chin-length hair, thin variable lineweight, two-tone cel shading",
+    "negativo_en": ["brand logos", "child", "teenage"]
+  }
+}
